@@ -4,7 +4,7 @@ Computer Science student at RMIT University in Melbourne, with minors in Data Sc
 
 Looking for internships and junior roles in backend, infrastructure or systems work.
 
-[kayrabulbul.dev](https://kayrabulbul.dev) · [Devlog](https://kayrabulbul.dev/devlog) · [LinkedIn](https://www.linkedin.com/in/kayra-bulbul-62834619a/) · [kayrabuldotdev@gmail.com](mailto:kayrabuldotdev@gmail.com)
+[kayrabulbul.dev](https://kayrabulbul.dev) · [Devlog](https://kayrabulbul.dev/devlog) · [kayrabuldotdev@gmail.com](mailto:kayrabuldotdev@gmail.com)
 
 ## Stack
 
